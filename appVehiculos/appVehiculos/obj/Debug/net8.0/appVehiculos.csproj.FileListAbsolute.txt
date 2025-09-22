@@ -1,0 +1,14 @@
+M:\documentos\UNIVERSIDAD\SEMESTRE 4\Programacion 2\C#\appVehiculos\appVehiculos\bin\Debug\net8.0\appVehiculos.exe
+M:\documentos\UNIVERSIDAD\SEMESTRE 4\Programacion 2\C#\appVehiculos\appVehiculos\bin\Debug\net8.0\appVehiculos.deps.json
+M:\documentos\UNIVERSIDAD\SEMESTRE 4\Programacion 2\C#\appVehiculos\appVehiculos\bin\Debug\net8.0\appVehiculos.runtimeconfig.json
+M:\documentos\UNIVERSIDAD\SEMESTRE 4\Programacion 2\C#\appVehiculos\appVehiculos\bin\Debug\net8.0\appVehiculos.dll
+M:\documentos\UNIVERSIDAD\SEMESTRE 4\Programacion 2\C#\appVehiculos\appVehiculos\bin\Debug\net8.0\appVehiculos.pdb
+M:\documentos\UNIVERSIDAD\SEMESTRE 4\Programacion 2\C#\appVehiculos\appVehiculos\obj\Debug\net8.0\appVehiculos.GeneratedMSBuildEditorConfig.editorconfig
+M:\documentos\UNIVERSIDAD\SEMESTRE 4\Programacion 2\C#\appVehiculos\appVehiculos\obj\Debug\net8.0\appVehiculos.AssemblyInfoInputs.cache
+M:\documentos\UNIVERSIDAD\SEMESTRE 4\Programacion 2\C#\appVehiculos\appVehiculos\obj\Debug\net8.0\appVehiculos.AssemblyInfo.cs
+M:\documentos\UNIVERSIDAD\SEMESTRE 4\Programacion 2\C#\appVehiculos\appVehiculos\obj\Debug\net8.0\appVehiculos.csproj.CoreCompileInputs.cache
+M:\documentos\UNIVERSIDAD\SEMESTRE 4\Programacion 2\C#\appVehiculos\appVehiculos\obj\Debug\net8.0\appVehiculos.dll
+M:\documentos\UNIVERSIDAD\SEMESTRE 4\Programacion 2\C#\appVehiculos\appVehiculos\obj\Debug\net8.0\refint\appVehiculos.dll
+M:\documentos\UNIVERSIDAD\SEMESTRE 4\Programacion 2\C#\appVehiculos\appVehiculos\obj\Debug\net8.0\appVehiculos.pdb
+M:\documentos\UNIVERSIDAD\SEMESTRE 4\Programacion 2\C#\appVehiculos\appVehiculos\obj\Debug\net8.0\appVehiculos.genruntimeconfig.cache
+M:\documentos\UNIVERSIDAD\SEMESTRE 4\Programacion 2\C#\appVehiculos\appVehiculos\obj\Debug\net8.0\ref\appVehiculos.dll
